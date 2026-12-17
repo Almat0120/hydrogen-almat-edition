@@ -1,0 +1,6 @@
+PySide6-Essentials>=6.8,<7
+pyqtgraph>=0.14,<0.15
+numpy>=2,<3
+pandas>=2.2,<4
+pyserial==3.5
+pytest>=8,<10
